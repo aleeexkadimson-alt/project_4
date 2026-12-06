@@ -1,0 +1,296 @@
+[
+    {
+        "ID": 1,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0432\u044b\u0434\u0430\u043d\u0430"
+    },
+    {
+        "ID": 2,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 103,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0432\u044b\u0434\u0430\u043d\u0430"
+    },
+    {
+        "ID": 104,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0432\u044b\u0434\u0430\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 104,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0432\u044b\u0434\u0430\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 103,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 104,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0447\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 104,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 104,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 104,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 100,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 101,
+        "name": "The Hobbit",
+        "author": "J.R.R.Tolkien",
+        "year": 1937,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 102,
+        "name": "Harry Potter",
+        "author": "J.K.Rowling",
+        "year": 1997,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    },
+    {
+        "ID": 104,
+        "name": "Test Book",
+        "author": "Test Author",
+        "year": 2020,
+        "status": "\u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0430"
+    }
+]
